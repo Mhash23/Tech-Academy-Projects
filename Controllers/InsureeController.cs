@@ -3,9 +3,9 @@ using System.Data.Entity;
 using System.Linq;
 using System.Net;
 using System.Web.Mvc;
-using YourAppNamespace.Models;
+using AppNamespace.Models;
 
-namespace YourAppNamespace.Controllers
+namespace AppNamespace.Controllers
 {
     public class InsureeController : Controller
     {
